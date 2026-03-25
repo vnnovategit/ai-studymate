@@ -1,0 +1,45 @@
+<svg width="800" height="1600" viewBox="0 0 800 1600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1600" fill="#F3FBF8"/>
+  <rect x="40" y="48" width="720" height="320" rx="40" fill="#0F172A"/>
+  <circle cx="665" cy="115" r="110" fill="#10B981" fill-opacity="0.22"/>
+  <text x="84" y="118" fill="#6EE7B7" font-size="20" font-family="Arial" font-weight="700">BIOLOGY UNIT 4</text>
+  <text x="84" y="176" fill="white" font-size="48" font-family="Arial" font-weight="700">Cell division</text>
+  <text x="84" y="228" fill="white" font-size="48" font-family="Arial" font-weight="700">and DNA repair</text>
+  <text x="84" y="272" fill="#CBD5E1" font-size="21" font-family="Arial">
+    <tspan x="84" dy="0">12 pages condensed into a focused,</tspan>
+    <tspan x="84" dy="28">exam-ready summary.</tspan>
+  </text>
+  <rect x="84" y="320" width="176" height="42" rx="21" fill="#111827" stroke="#34D399"/>
+  <text x="108" y="347" fill="#D1FAE5" font-size="17" font-family="Arial">High retention mode</text>
+  <text x="40" y="452" fill="#0F172A" font-size="34" font-family="Arial" font-weight="700">Smart Summary</text>
+  <rect x="40" y="490" width="720" height="168" rx="30" fill="white"/>
+  <rect x="64" y="514" width="16" height="120" rx="8" fill="#10B981"/>
+  <text x="104" y="556" fill="#0F172A" font-size="24" font-family="Arial" font-weight="700">Concept Clusters</text>
+  <text x="104" y="590" fill="#475569" font-size="20" font-family="Arial">
+    <tspan x="104" dy="0">The AI grouped lecture notes into topic-based blocks</tspan>
+    <tspan x="104" dy="26">so revision starts with the highest-yield concepts.</tspan>
+  </text>
+  <rect x="40" y="678" width="720" height="168" rx="30" fill="white"/>
+  <rect x="64" y="702" width="16" height="120" rx="8" fill="#3B82F6"/>
+  <text x="104" y="744" fill="#0F172A" font-size="24" font-family="Arial" font-weight="700">Exam Language</text>
+  <text x="104" y="778" fill="#475569" font-size="20" font-family="Arial">
+    <tspan x="104" dy="0">Long explanations were compressed into short,</tspan>
+    <tspan x="104" dy="26">scannable lines designed for fast review before tests.</tspan>
+  </text>
+  <rect x="40" y="866" width="720" height="168" rx="30" fill="white"/>
+  <rect x="64" y="890" width="16" height="120" rx="8" fill="#111827"/>
+  <text x="104" y="932" fill="#0F172A" font-size="24" font-family="Arial" font-weight="700">Revision Signals</text>
+  <text x="104" y="966" fill="#475569" font-size="20" font-family="Arial">
+    <tspan x="104" dy="0">Important terms and processes were surfaced first</tspan>
+    <tspan x="104" dy="26">to make final revision more targeted and efficient.</tspan>
+  </text>
+  <text x="40" y="1126" fill="#0F172A" font-size="34" font-family="Arial" font-weight="700">Key Terms</text>
+  <rect x="40" y="1168" width="220" height="54" rx="27" fill="white" stroke="#CFE8DE"/>
+  <text x="90" y="1202" fill="#0F172A" font-size="20" font-family="Arial">DNA Replication</text>
+  <rect x="280" y="1168" width="142" height="54" rx="27" fill="white" stroke="#CFE8DE"/>
+  <text x="328" y="1202" fill="#0F172A" font-size="20" font-family="Arial">Mitosis</text>
+  <rect x="442" y="1168" width="240" height="54" rx="27" fill="white" stroke="#CFE8DE"/>
+  <text x="476" y="1202" fill="#0F172A" font-size="19" font-family="Arial">Checkpoint Proteins</text>
+  <rect x="40" y="1244" width="178" height="54" rx="27" fill="white" stroke="#CFE8DE"/>
+  <text x="85" y="1278" fill="#0F172A" font-size="20" font-family="Arial">Mutation Repair</text>
+</svg>

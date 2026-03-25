@@ -1,0 +1,81 @@
+<svg width="800" height="1600" viewBox="0 0 800 1600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1600" fill="#F3FBF8"/>
+  <rect x="0" y="0" width="800" height="540" fill="url(#bg)"/>
+  <circle cx="694" cy="126" r="128" fill="#6EE7B7" fill-opacity="0.25"/>
+  <circle cx="92" cy="418" r="154" fill="#A7F3D0" fill-opacity="0.22"/>
+  <rect x="40" y="48" width="720" height="360" rx="42" fill="url(#hero)"/>
+  <text x="84" y="124" fill="white" font-size="52" font-family="Arial" font-weight="700">AI StudyMate</text>
+  <text x="84" y="176" fill="#D1FAE5" font-size="24" font-family="Arial">
+    <tspan x="84" dy="0">Your smart study companion for notes, quizzes,</tspan>
+    <tspan x="84" dy="30">and revision.</tspan>
+  </text>
+  <rect x="84" y="218" width="162" height="44" rx="22" fill="#0B2F2A" fill-opacity="0.22" stroke="#A7F3D0"/>
+  <text x="123" y="246" fill="white" font-size="18" font-family="Arial">3 subjects active</text>
+  <rect x="84" y="290" width="632" height="86" rx="26" fill="white" fill-opacity="0.14" stroke="white" stroke-opacity="0.24"/>
+  <text x="112" y="330" fill="#D1FAE5" font-size="18" font-family="Arial">Tonight's goal</text>
+  <text x="112" y="350" fill="white" font-size="28" font-family="Arial" font-weight="700">
+    <tspan x="112" dy="0">Finish Biology summary and score</tspan>
+    <tspan x="112" dy="32">90% on physics quiz</tspan>
+  </text>
+  <rect x="40" y="446" width="220" height="152" rx="30" fill="#0F766E"/>
+  <text x="72" y="500" fill="#A7F3D0" font-size="18" font-family="Arial">Weekly Focus</text>
+  <text x="72" y="548" fill="white" font-size="46" font-family="Arial" font-weight="700">14h</text>
+  <text x="72" y="580" fill="#D1FAE5" font-size="20" font-family="Arial">Deep study logged</text>
+  <rect x="280" y="446" width="220" height="152" rx="30" fill="#111827"/>
+  <text x="312" y="500" fill="#93C5FD" font-size="18" font-family="Arial">Quiz Accuracy</text>
+  <text x="312" y="548" fill="white" font-size="46" font-family="Arial" font-weight="700">86%</text>
+  <text x="312" y="580" fill="#CBD5E1" font-size="20" font-family="Arial">Across 48 questions</text>
+  <rect x="520" y="446" width="240" height="152" rx="30" fill="#ECFDF5"/>
+  <text x="552" y="500" fill="#0F766E" font-size="18" font-family="Arial">Flashcards</text>
+  <text x="552" y="548" fill="#0F172A" font-size="46" font-family="Arial" font-weight="700">42</text>
+  <text x="552" y="580" fill="#475569" font-size="20" font-family="Arial">Reviewed today</text>
+  <text x="40" y="674" fill="#0F172A" font-size="36" font-family="Arial" font-weight="700">Continue Studying</text>
+  <rect x="40" y="716" width="720" height="146" rx="32" fill="white"/>
+  <rect x="66" y="742" width="88" height="88" rx="24" fill="#D1FAE5"/>
+  <text x="190" y="758" fill="#0F766E" font-size="18" font-family="Arial" font-weight="700">BIOLOGY</text>
+  <text x="190" y="798" fill="#0F172A" font-size="30" font-family="Arial" font-weight="700">Cell Division Sprint</text>
+  <text x="190" y="830" fill="#475569" font-size="20" font-family="Arial">
+    <tspan x="190" dy="0">12 pages converted into</tspan>
+    <tspan x="190" dy="26">summary + quiz</tspan>
+  </text>
+  <rect x="40" y="882" width="720" height="146" rx="32" fill="white"/>
+  <rect x="66" y="908" width="88" height="88" rx="24" fill="#DBEAFE"/>
+  <text x="190" y="924" fill="#2563EB" font-size="18" font-family="Arial" font-weight="700">PHYSICS</text>
+  <text x="190" y="964" fill="#0F172A" font-size="30" font-family="Arial" font-weight="700">Motion Formula Revision</text>
+  <text x="190" y="996" fill="#475569" font-size="20" font-family="Arial">
+    <tspan x="190" dy="0">18 flashcards ready</tspan>
+    <tspan x="190" dy="26">for tonight</tspan>
+  </text>
+  <text x="40" y="1110" fill="#0F172A" font-size="36" font-family="Arial" font-weight="700">Quick Tools</text>
+  <rect x="40" y="1150" width="220" height="170" rx="30" fill="white"/>
+  <rect x="290" y="1150" width="220" height="170" rx="30" fill="white"/>
+  <rect x="540" y="1150" width="220" height="170" rx="30" fill="white"/>
+  <text x="72" y="1216" fill="#10B981" font-size="18" font-family="Arial">AI Summary</text>
+  <text x="72" y="1260" fill="#0F172A" font-size="28" font-family="Arial" font-weight="700">Condense Notes</text>
+  <text x="72" y="1292" fill="#475569" font-size="18" font-family="Arial">
+    <tspan x="72" dy="0">Turn long notes into</tspan>
+    <tspan x="72" dy="24">focused exam briefs</tspan>
+  </text>
+  <text x="322" y="1216" fill="#2563EB" font-size="18" font-family="Arial">Quiz Mode</text>
+  <text x="322" y="1260" fill="#0F172A" font-size="28" font-family="Arial" font-weight="700">Practice Recall</text>
+  <text x="322" y="1292" fill="#475569" font-size="18" font-family="Arial">
+    <tspan x="322" dy="0">Generate MCQs and</tspan>
+    <tspan x="322" dy="24">concept checks</tspan>
+  </text>
+  <text x="572" y="1216" fill="#0F766E" font-size="18" font-family="Arial">Flashcards</text>
+  <text x="572" y="1260" fill="#0F172A" font-size="28" font-family="Arial" font-weight="700">Review Faster</text>
+  <text x="572" y="1292" fill="#475569" font-size="18" font-family="Arial">
+    <tspan x="572" dy="0">Revise using spaced</tspan>
+    <tspan x="572" dy="24">repetition sets</tspan>
+  </text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="40" y1="48" x2="760" y2="408" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#065F46"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+</svg>
